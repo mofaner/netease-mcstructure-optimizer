@@ -1,6 +1,6 @@
 # netease-mcstructure-optimizer
 
-将《我的世界》基岩版（Minecraft Bedrock）原版 `.mcstructure` 结构文件无损转换为**网易中国版（3.10+）位压缩优化格式**（`netease_bit_count` + `netease_block_indices`）的零依赖 Python 工具，同时支持逆向还原回原版格式。
+将我的世界基岩版（Minecraft Bedrock）原版 `.mcstructure` 结构文件无损转换为**网易中国版（3.10+）位压缩优化格式**（`netease_bit_count` + `netease_block_indices`）的零依赖 Python 工具，同时支持逆向还原回原版格式。
 
 ## 特性
 
